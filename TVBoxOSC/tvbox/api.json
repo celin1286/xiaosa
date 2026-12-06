@@ -50,15 +50,6 @@
             }
         },
         {
-            "key": "未来",
-            "name": "未来 • APP",
-            "type": 3,
-            "api": "csp_AppWL",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
-        },
-        {
             "key": "快映fox",
             "name": "快映 • APP",
             "type": 3,
@@ -191,7 +182,7 @@
                 "host": "",
                 "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
                 "version": "3.0.0.7",
-                "decrypt": "0"
+                "decrypt": "1"
             }
         },
         {
@@ -251,7 +242,7 @@
                 "host": "",
                 "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
                 "version": "1.0.0.3",
-                "decrypt": "0"
+                "decrypt": "1"
             }
         },
         {
