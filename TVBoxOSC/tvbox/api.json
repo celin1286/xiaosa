@@ -555,21 +555,7 @@
             "quickSearch": 1,
             "ext": {
                 "site":[
-                    "https://4kzn.cc"
-                ]
-            },
-            "timeout": 60
-        },
-        {
-            "key": "小丑",
-            "name": "小丑 • 4K",
-            "type": 3,
-            "api": "csp_4KZhinan",
-            "searchable": 1,
-            "quickSearch": 1,
-            "ext": {
-                "site":[
-                    "https://4kxc.com"
+                    "https://4kzn.com"
                 ]
             },
             "timeout": 60
@@ -843,7 +829,6 @@
             "type": 3,
             "ext": {
                 "site":[
-                    "https://www.whhyn.com",
                     "https://www.zxfmj.com"
                 ]
             }
@@ -1180,19 +1165,6 @@
             "changeable": 0,
             "style": {
                 "type": "list"
-            }
-        },
-        {
-            "key": "童趣",
-            "name": "童趣 • 儿童",
-            "type": 3,
-            "api": "csp_TongQu",
-            "searchable": 1,
-            "quickSearch": 0,
-            "changeable": 0,
-            "style": {
-                "type": "rect",
-                "ratio": 1.618
             }
         },
         {
