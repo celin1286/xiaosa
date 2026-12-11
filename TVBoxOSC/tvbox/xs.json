@@ -335,6 +335,24 @@
             "timeout": 60
         },
         {
+            "key": "泡沫",
+            "name": "泡沫 • 4K",
+            "type": 3,
+            "api": "csp_Pomo",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": {
+                "site": [
+                    "https://pomo.mom",
+                    "https://pomo4k.mom",
+                    "https://www.omo1.cc",
+                    "https://www.omo2.cc",
+                    "https://www.omo3.cc"
+                ]
+            },
+            "timeout": 60
+        },
+        {
             "key": "七猫短剧",
             "name": "七猫 • 短剧",
             "type": 3,
@@ -435,13 +453,6 @@
             "type": 3,
             "api": "csp_Jpys",
             "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-        },
-        {
-            "key": "骚火影视",
-            "name": "骚火 • 影视",
-            "type": 3,
-            "api": "csp_SaoHuo",
-            "ext": "https://shdy5.us"
         },
         {
             "key": "爱看机器人",
