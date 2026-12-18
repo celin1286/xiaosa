@@ -1043,6 +1043,16 @@
             "timeout": 60
         },
         {
+            "key": "鬼鬼",
+            "name": "鬼鬼 • 搜索",
+            "type": 3,
+            "api": "csp_GuiGui",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "timeout": 60
+        },
+        {
             "key": "88看球",
             "name": "88 • 看球",
             "type": 3,
