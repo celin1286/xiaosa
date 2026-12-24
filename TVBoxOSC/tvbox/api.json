@@ -61,6 +61,15 @@
             "filterable": 0
         },
         {
+            "key": "看么",
+            "name": "看么 • APP",
+            "type": 3,
+            "api": "csp_KanJuMe",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+        {
             "key": "咕噜",
             "name": "咕噜 • APP",
             "type": 3,
@@ -249,6 +258,19 @@
                 "dataIv": "oW5UxZ5kWVr1DI69",
                 "init": "initV122",
                 "ua": "okhttp/3.10.0"
+            }
+        },
+        {
+            "key": "星缘",
+            "name": "星梦 • APP",
+            "type": 3,
+            "api": "csp_AppGet",
+            "searchable": 1,
+            "changeable": 1,
+            "ext": {
+                "site": "https://ys.vidz.asia/yz.txt",
+                "dataKey": "29f93259f461f29c",
+                "dataIv": "29f93259f461f29c"
             }
         },
         {
@@ -526,8 +548,8 @@
             "quickSearch": 1,
             "ext": {
                 "site":[
-                    "https://www.hdmoli.me",
-                    "https://www.hdmoli.org"
+                    "https://www.hdmoli.com",
+                    "https://www.hdmoli.pro"
                 ]
             },
             "timeout": 60
@@ -640,19 +662,6 @@
             "name": "星芽 • 短剧",
             "type": 3,
             "api": "csp_ShortXingya",
-            "genre": "shortdrama"
-        },
-        {
-            "key": "果果短剧",
-            "name": "果果 • 短剧",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "ext": {
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
-                "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
-            },
             "genre": "shortdrama"
         },
         {
