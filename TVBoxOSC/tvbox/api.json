@@ -777,12 +777,6 @@
             }
         },
         {
-            "key": "赏月动漫",
-            "name": "赏月 • 动漫",
-            "type": 3,
-            "api": "csp_AnimeTsukimi"
-        },
-        {
             "key": "稀饭动漫",
             "name": "稀饭 • 动漫",
             "type": 3,
