@@ -573,6 +573,20 @@
             "timeout": 60
         },
         {
+            "key": "六维",
+            "name": "六维 • 4K",
+            "type": 3,
+            "api": "csp_New6v",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": {
+                "site":[
+                    "https://www.xb6v.com",
+                    "https://www.hao6v.org"
+                ]
+            }
+        },
+        {
             "key": "爱盼",
             "name": "爱盼 • 4K",
             "type": 3,
@@ -816,16 +830,6 @@
                     "https://www.zxfmj.com"
                 ]
             }
-        },
-        {
-            "key": "New6v",
-            "name": "New6V • 磁力",
-            "type": 3,
-            "api": "csp_New6v",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://www.xb6v.com"
         },
         {
             "key": "美剧迷",

@@ -307,6 +307,20 @@
             "api": "csp_SP360"
         },
         {
+            "key": "六维",
+            "name": "六维 • 4K",
+            "type": 3,
+            "api": "csp_New6v",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": {
+                "site": [
+                    "https://www.xb6v.com",
+                    "https://www.hao6v.org"
+                ]
+            }
+        },
+        {
             "key": "七猫短剧",
             "name": "七猫 • 短剧",
             "type": 3,
